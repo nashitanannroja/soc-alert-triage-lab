@@ -12,6 +12,12 @@ Simulate a real-world Security Operations Center (SOC) alert triage scenario by 
 ## Lab Overview
 This lab demonstrates alert investigation by forwarding Windows security logs to Splunk and analyzing suspicious activity.
 
+## Lab Architecture
+- Endpoint: Windows 10/11
+- SIEM: Splunk
+- Attacker Simulation: Local activity
+- Log Source: Windows Security Event Logs
+
 ## Skills Demonstrated
 - SIEM log analysis
 - Alert triage
